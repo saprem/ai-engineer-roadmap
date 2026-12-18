@@ -1,0 +1,11 @@
+# Local Docsify preview scaffolding (not part of the published roadmap content).
+# Remove these entries if you want to publish the repo as a GitHub Pages site.
+index.html
+_sidebar.md
+.nojekyll
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.swp
+*~
